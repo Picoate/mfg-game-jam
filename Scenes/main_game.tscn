@@ -1,3 +1,10 @@
 [gd_scene format=3 uid="uid://dmuehoabsk6lk"]
 
+[ext_resource type="Texture2D" uid="uid://ctrg27ds5vonf" path="res://Sprites/Untitled.png" id="1_l756w"]
+
 [node name="Main Game" type="Node2D" unique_id=253120012]
+
+[node name="Untitled" type="Sprite2D" parent="." unique_id=1293167090]
+position = Vector2(640.00006, 360)
+scale = Vector2(1.111111, 1.111111)
+texture = ExtResource("1_l756w")
