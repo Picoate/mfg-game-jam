@@ -1,10 +1,45 @@
 [gd_scene format=3 uid="uid://dmuehoabsk6lk"]
 
 [ext_resource type="Texture2D" uid="uid://ctrg27ds5vonf" path="res://Sprites/Untitled.png" id="1_l756w"]
+[ext_resource type="Script" uid="uid://chlux83m3s57f" path="res://Scripts/left door.gd" id="1_pu3va"]
 
 [node name="Main Game" type="Node2D" unique_id=253120012]
+script = ExtResource("1_pu3va")
 
 [node name="Untitled" type="Sprite2D" parent="." unique_id=1293167090]
 position = Vector2(640.00006, 360)
 scale = Vector2(1.111111, 1.111111)
 texture = ExtResource("1_l756w")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1051358979]
+
+[node name="Left door" type="ColorRect" parent="CanvasLayer" unique_id=1443181090]
+offset_left = 26.0
+offset_top = 236.0
+offset_right = 258.0
+offset_bottom = 721.0
+color = Color(0, 0, 0, 1)
+
+[node name="Right door" type="ColorRect" parent="CanvasLayer" unique_id=469267899]
+offset_left = 1028.0
+offset_top = 236.0
+offset_right = 1260.0
+offset_bottom = 721.0
+color = Color(0, 0, 0, 1)
+
+[node name="right door Button" type="Button" parent="." unique_id=1070453734]
+offset_left = 1114.0
+offset_top = 155.0
+offset_right = 1180.0
+offset_bottom = 221.0
+text = "Door"
+
+[node name="left door Button" type="Button" parent="." unique_id=726679354]
+offset_left = 108.0
+offset_top = 156.0
+offset_right = 174.0
+offset_bottom = 222.0
+text = "Door"
+
+[connection signal="pressed" from="right door Button" to="." method="_on_right_door_button_pressed"]
+[connection signal="pressed" from="left door Button" to="." method="_on_left_door_button_pressed"]
