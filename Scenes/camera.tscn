@@ -1,6 +1,11 @@
 [gd_scene format=3 uid="uid://b3f717ytrcj78"]
 
+[ext_resource type="Script" uid="uid://cisdgrhkpbkgx" path="res://Scripts/back_button.gd" id="1_375tr"]
+
+[sub_resource type="GDScript" id="GDScript_7pnm2"]
+
 [node name="Camera" type="Node2D" unique_id=1457197243]
+script = SubResource("GDScript_7pnm2")
 
 [node name="Line2D" type="Line2D" parent="." unique_id=999658401]
 position = Vector2(65.8833, 0)
@@ -11,7 +16,7 @@ points = PackedVector2Array(1052.8331, 646, 930.12494, 634, 926.89575, 599, 931.
 position = Vector2(-14, 1)
 points = PackedVector2Array(1149, 523, 1147, 606, 1148, 641)
 
-[node name="Camera1" type="Button" parent="." unique_id=1543946780]
+[node name="CameraButton1" type="Button" parent="." unique_id=1543946780]
 offset_left = 1007.0
 offset_top = 519.0
 offset_right = 1085.0
@@ -19,7 +24,7 @@ offset_bottom = 550.0
 theme_override_font_sizes/font_size = 16
 text = "Camera1"
 
-[node name="Camera2" type="Button" parent="." unique_id=216734765]
+[node name="CameraButton2" type="Button" parent="." unique_id=216734765]
 offset_left = 1096.0
 offset_top = 501.0
 offset_right = 1174.0
@@ -27,7 +32,7 @@ offset_bottom = 532.0
 theme_override_font_sizes/font_size = 16
 text = "Camera2"
 
-[node name="Camera3" type="Button" parent="." unique_id=2054725969]
+[node name="CameraButton3" type="Button" parent="." unique_id=2054725969]
 offset_left = 1167.0
 offset_top = 571.0
 offset_right = 1245.0
@@ -35,7 +40,7 @@ offset_bottom = 602.0
 theme_override_font_sizes/font_size = 16
 text = "Camera3"
 
-[node name="Camera4" type="Button" parent="." unique_id=388358122]
+[node name="CameraButton4" type="Button" parent="." unique_id=388358122]
 offset_left = 1073.0
 offset_top = 629.0
 offset_right = 1151.0
@@ -43,7 +48,7 @@ offset_bottom = 660.0
 theme_override_font_sizes/font_size = 16
 text = "Camera4"
 
-[node name="Camera5" type="Button" parent="." unique_id=1039666131]
+[node name="CameraButton5" type="Button" parent="." unique_id=1039666131]
 offset_left = 906.0
 offset_top = 542.0
 offset_right = 984.0
@@ -51,7 +56,7 @@ offset_bottom = 573.0
 theme_override_font_sizes/font_size = 16
 text = "Camera5"
 
-[node name="Camera6" type="Button" parent="." unique_id=1538728857]
+[node name="CameraButton6" type="Button" parent="." unique_id=1538728857]
 offset_left = 919.0
 offset_top = 621.0
 offset_right = 997.0
@@ -73,3 +78,11 @@ offset_right = 42.0
 offset_bottom = 23.0
 text = "you"
 uppercase = true
+
+[node name="Back Button" type="Button" parent="." unique_id=1886052741]
+offset_left = 815.0
+offset_top = 667.0
+offset_right = 934.0
+offset_bottom = 707.0
+text = "Back"
+script = ExtResource("1_375tr")

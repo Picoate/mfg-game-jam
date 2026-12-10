@@ -1,34 +1,29 @@
 [gd_scene format=3 uid="uid://dmuehoabsk6lk"]
 
 [ext_resource type="Texture2D" uid="uid://ctrg27ds5vonf" path="res://Sprites/Untitled.png" id="1_l756w"]
-[ext_resource type="Script" uid="uid://chlux83m3s57f" path="res://Scripts/left door.gd" id="1_pu3va"]
 [ext_resource type="FontFile" uid="uid://ddn68tk3vn2fb" path="res://Sprites/BitcountGridDouble-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf" id="3_0e3vx"]
+[ext_resource type="Script" uid="uid://cup18yxua6qvy" path="res://Scripts/left_door_button.gd" id="3_bb2iq"]
+[ext_resource type="Script" uid="uid://q21qhuk6eu8e" path="res://Scripts/right_door_button.gd" id="3_mgc0q"]
+[ext_resource type="Script" uid="uid://c4cq11mof61si" path="res://Scripts/camera_button.gd" id="4_6j5ir"]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_epuva"]
+[sub_resource type="GDScript" id="GDScript_18r40"]
+script/source = "extends Node2D
+
+@onready var left_door: ColorRect = $\"CanvasLayer/Left door\"
+@onready var right_door: ColorRect = $\"CanvasLayer/Right door\"
+
+
+var is_left_open: bool = false
+var is_right_open: bool = false
+"
 
 [node name="Main Game" type="Node2D" unique_id=253120012]
-script = ExtResource("1_pu3va")
+script = SubResource("GDScript_18r40")
 
 [node name="Untitled" type="Sprite2D" parent="." unique_id=1293167090]
 position = Vector2(640.00006, 360)
 scale = Vector2(1.111111, 1.111111)
 texture = ExtResource("1_l756w")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1051358979]
-
-[node name="Left door" type="ColorRect" parent="CanvasLayer" unique_id=1443181090]
-offset_left = 26.0
-offset_top = 236.0
-offset_right = 258.0
-offset_bottom = 721.0
-color = Color(0, 0, 0, 1)
-
-[node name="Right door" type="ColorRect" parent="CanvasLayer" unique_id=469267899]
-offset_left = 1028.0
-offset_top = 236.0
-offset_right = 1260.0
-offset_bottom = 721.0
-color = Color(0, 0, 0, 1)
 
 [node name="right door Button" type="Button" parent="." unique_id=1070453734]
 offset_left = 1028.0
@@ -37,6 +32,7 @@ offset_right = 1261.0
 offset_bottom = 221.0
 theme_override_font_sizes/font_size = 48
 text = "Door"
+script = ExtResource("3_mgc0q")
 
 [node name="left door Button" type="Button" parent="." unique_id=726679354]
 offset_left = 27.0
@@ -45,6 +41,7 @@ offset_right = 260.0
 offset_bottom = 231.0
 theme_override_font_sizes/font_size = 48
 text = "Door"
+script = ExtResource("3_bb2iq")
 
 [node name="Camera button" type="Button" parent="." unique_id=1308551659]
 offset_left = 980.0
@@ -58,8 +55,26 @@ theme_override_colors/icon_normal_color = Color(0.12437148, 0.00037132873, 0.264
 theme_override_colors/icon_focus_color = Color(0.13725491, 0.03137255, 0.13725491, 1)
 theme_override_fonts/font = ExtResource("3_0e3vx")
 theme_override_font_sizes/font_size = 46
-theme_override_icons/icon = SubResource("ViewportTexture_epuva")
 text = "Cameras"
+script = ExtResource("4_6j5ir")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1051358979]
+
+[node name="Left door" type="ColorRect" parent="CanvasLayer" unique_id=1443181090]
+unique_name_in_owner = true
+offset_left = 26.0
+offset_top = 236.0
+offset_right = 258.0
+offset_bottom = 721.0
+color = Color(0, 0, 0, 1)
+
+[node name="Right door" type="ColorRect" parent="CanvasLayer" unique_id=469267899]
+unique_name_in_owner = true
+offset_left = 1028.0
+offset_top = 236.0
+offset_right = 1260.0
+offset_bottom = 721.0
+color = Color(0, 0, 0, 1)
 
 [connection signal="pressed" from="right door Button" to="." method="_on_right_door_button_pressed"]
 [connection signal="pressed" from="left door Button" to="." method="_on_left_door_button_pressed"]
