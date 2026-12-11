@@ -6,19 +6,27 @@
 [node name="win" type="Node2D" unique_id=293667178]
 
 [node name="Label" type="Label" parent="." unique_id=989909302]
-offset_left = 238.0
-offset_top = 87.0
-offset_right = 1014.0
-offset_bottom = 292.0
+offset_left = 259.0
+offset_top = 139.0
+offset_right = 1035.0
+offset_bottom = 344.0
 theme_override_font_sizes/font_size = 150
 text = "YOU WON!"
 
 [node name="nother retry button" type="Button" parent="." unique_id=513169972]
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 320.0
+offset_top = 472.0
+offset_right = 433.0
+offset_bottom = 529.0
+theme_override_font_sizes/font_size = 35
+text = "RETRY"
 script = ExtResource("1_3mm25")
 
 [node name="nother main menu button" type="Button" parent="." unique_id=1977309391]
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 765.0
+offset_top = 471.0
+offset_right = 964.0
+offset_bottom = 528.0
+theme_override_font_sizes/font_size = 35
+text = "Main Menu"
 script = ExtResource("2_611cj")

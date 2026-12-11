@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://delrhwodlhvxu"]
 
-[ext_resource type="Script" uid="uid://dggae2jkvwfgh" path="res://Scripts/jumpscare.gd" id="1_dkw4f"]
-[ext_resource type="Texture2D" uid="uid://d3w7m1ccj1ygj" path="res://Sprites/backgrond/jumpscare.png" id="1_lc0cw"]
+[ext_resource type="Script" uid="uid://dggae2jkvwfgh" path="res://Scripts/jumpscare.gd" id="1_xq14c"]
+[ext_resource type="Texture2D" uid="uid://d3w7m1ccj1ygj" path="res://Sprites/jumpscare.png" id="2_furvr"]
 
 [node name="jumpscare" type="Control" unique_id=1695837993]
 layout_mode = 3
@@ -14,7 +14,7 @@ offset_right = 103.0
 offset_bottom = 448.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_dkw4f")
+script = ExtResource("1_xq14c")
 
 [node name="Jumpscare cat" type="TextureRect" parent="." unique_id=556961285]
 unique_name_in_owner = true
@@ -23,4 +23,4 @@ offset_left = 104.0
 offset_top = -174.0
 offset_right = 1371.4904
 offset_bottom = 961.0
-texture = ExtResource("1_lc0cw")
+texture = ExtResource("2_furvr")

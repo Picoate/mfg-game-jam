@@ -30,10 +30,10 @@ texture = ExtResource("1_mhsga")
 
 [node name="Cam cat" type="TextureRect" parent="." unique_id=1833557134]
 unique_name_in_owner = true
-offset_left = 940.0
-offset_top = 184.0
-offset_right = 1258.0
-offset_bottom = 561.0
+offset_left = 514.0
+offset_top = 16.0
+offset_right = 832.0
+offset_bottom = 393.0
 texture = ExtResource("15_0pbyf")
 
 [node name="Line2D" type="Line2D" parent="." unique_id=999658401]

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://81if3xh2c3cj"]
+
+[ext_resource type="Script" uid="uid://bgwp4abtgcubp" path="res://Scripts/bak_button.gd" id="1_i6t4g"]
+[ext_resource type="Texture2D" uid="uid://josw66pwxx2v" path="res://Sprites/Screenshot 2026-12-11 001459.png" id="1_omtrn"]
+[ext_resource type="Texture2D" uid="uid://cguox7ntoym8r" path="res://Sprites/Screenshot 2026-12-10 191037.png" id="2_i6t4g"]
+[ext_resource type="Texture2D" uid="uid://c50itjyhifygw" path="res://Sprites/Screenshot 2026-12-11 002015.png" id="3_p8jf4"]
+
+[node name="Tutorial" type="Control" unique_id=716444501]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BakButton" type="Button" parent="." unique_id=548598292]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 684.0
+offset_right = 67.0
+offset_bottom = 719.0
+theme_override_font_sizes/font_size = 19
+text = "Back"
+script = ExtResource("1_i6t4g")
+
+[node name="Label" type="Label" parent="." unique_id=243501162]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 31.0
+offset_right = 282.0
+offset_bottom = 54.0
+theme_override_font_sizes/font_size = 35
+text = "Click and hold this Button 11 times to win"
+
+[node name="Screenshot20261211001459" type="Sprite2D" parent="." unique_id=1727431418]
+position = Vector2(951.00006, 56)
+scale = Vector2(1.3382838, 1.96875)
+texture = ExtResource("1_omtrn")
+
+[node name="Screenshot20261210191037" type="Sprite2D" parent="." unique_id=578508532]
+position = Vector2(333, 273)
+texture = ExtResource("2_i6t4g")
+
+[node name="Label2" type="Label" parent="." unique_id=162944802]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 99.0
+offset_right = 290.0
+offset_bottom = 148.0
+theme_override_font_sizes/font_size = 35
+text = "Check Cameras"
+
+[node name="Screenshot20261211002015" type="Sprite2D" parent="." unique_id=967092897]
+position = Vector2(827, 508)
+texture = ExtResource("3_p8jf4")
+
+[node name="Label3" type="Label" parent="." unique_id=242778679]
+layout_mode = 0
+offset_left = 85.0
+offset_top = 493.0
+offset_right = 348.0
+offset_bottom = 542.0
+theme_override_font_sizes/font_size = 35
+text = "Close the door when IT reaches Cams4 and 6"

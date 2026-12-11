@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3w7m1ccj1ygj"
-path="res://.godot/imported/jumpscare.png-7f783ef6e2e734dfd3b65721fb8d8198.ctex"
+path="res://.godot/imported/jumpscare.png-fb128c44b8cdc5774bd2875475a92b86.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/backgrond/jumpscare.png"
-dest_files=["res://.godot/imported/jumpscare.png-7f783ef6e2e734dfd3b65721fb8d8198.ctex"]
+source_file="res://Sprites/jumpscare.png"
+dest_files=["res://.godot/imported/jumpscare.png-fb128c44b8cdc5774bd2875475a92b86.ctex"]
 
 [params]
 
