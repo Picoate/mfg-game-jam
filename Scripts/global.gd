@@ -10,7 +10,7 @@ var power = 100.0
 var door_drain = 1.0
 var cam_drain = 0.25
 var main_scene = "res://Scenes/main_game.tscn"
-var jumpscare_scene = "res://jumpscare.tscn"
+var jumpscare_scene = "res://Scenes/jumpscare.tscn"
 
 var night_running = true
 

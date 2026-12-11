@@ -6,7 +6,7 @@ extends Button
 @export var cranks_to_win = 11
 @export var wind_time = 2.0
 @export var cooldown_time = 5.0
-@export var win_scene = "res://win.tscn"
+@export var win_scene = "res://Scenes/win.tscn"
 
 var holding = false
 var progress = 0.0

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cnlc84iv0qiqn"]
+
+[ext_resource type="Texture2D" uid="uid://bbgaop6oi0et2" path="res://Sprites/Catenpiper.png" id="1_48xlc"]
+[ext_resource type="Script" uid="uid://3lg80dqh7its" path="res://Scripts/go_to_night.gd" id="2_1ehe0"]
+
+[node name="main menu" type="Node2D" unique_id=1325421372]
+
+[node name="cattenpiper" type="TextureRect" parent="." unique_id=1141585147]
+offset_left = 121.0
+offset_top = -25.0
+offset_right = 1988.0
+offset_bottom = 2378.6328
+texture = ExtResource("1_48xlc")
+
+[node name="Label" type="Label" parent="." unique_id=797292969]
+offset_right = 687.0
+offset_bottom = 457.0
+theme_override_font_sizes/font_size = 125
+text = "Grayson's 
+Diner"
+
+[node name="Go to night" type="Button" parent="." unique_id=181339418]
+offset_left = 2.0
+offset_top = 465.0
+offset_right = 99.0
+offset_bottom = 496.0
+theme_override_font_sizes/font_size = 75
+text = "Go to Night"
+script = ExtResource("2_1ehe0")

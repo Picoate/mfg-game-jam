@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://delrhwodlhvxu"]
 
-[ext_resource type="Script" uid="uid://dggae2jkvwfgh" path="res://jumpscare.gd" id="1_dkw4f"]
+[ext_resource type="Script" uid="uid://dggae2jkvwfgh" path="res://Scripts/jumpscare.gd" id="1_dkw4f"]
 [ext_resource type="Texture2D" uid="uid://d3w7m1ccj1ygj" path="res://Sprites/backgrond/jumpscare.png" id="1_lc0cw"]
 
 [node name="jumpscare" type="Control" unique_id=1695837993]
