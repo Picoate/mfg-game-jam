@@ -4,6 +4,8 @@
 [ext_resource type="FontFile" uid="uid://ddn68tk3vn2fb" path="res://Sprites/BitcountGridDouble-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf" id="1_qgh6o"]
 [ext_resource type="Script" uid="uid://cnytmjgkr12jq" path="res://Scripts/main_menu_button.gd" id="2_04a82"]
 [ext_resource type="FontFile" uid="uid://c4ayklft8hjqs" path="res://Sprites/Ghastly Panic.ttf" id="4_7jneu"]
+[ext_resource type="AudioStream" uid="uid://b4m3kd12acvru" path="res://Sfx/447977__ggakatsukip__s0305091213_door-open.wav" id="4_emrbh"]
+[ext_resource type="AudioStream" uid="uid://cru62xlnvmr7" path="res://Sfx/mondamusic-horror-ambience-529568.mp3" id="6_emrbh"]
 
 [node name="lose" type="Node2D" unique_id=318000652]
 
@@ -31,6 +33,7 @@ theme_override_fonts/font = ExtResource("1_qgh6o")
 theme_override_font_sizes/font_size = 33
 text = "Go to main menu"
 script = ExtResource("2_04a82")
+click_sound = ExtResource("4_emrbh")
 
 [node name="Label" type="Label" parent="." unique_id=1227307125]
 offset_left = 321.0
@@ -41,3 +44,7 @@ theme_override_colors/font_color = Color(0.94509804, 0.09019608, 0, 1)
 theme_override_fonts/font = ExtResource("4_7jneu")
 theme_override_font_sizes/font_size = 300
 text = "GAME OVER"
+
+[node name="ambience" type="AudioStreamPlayer2D" parent="." unique_id=572235563]
+stream = ExtResource("6_emrbh")
+autoplay = true

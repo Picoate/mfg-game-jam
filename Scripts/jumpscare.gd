@@ -1,7 +1,11 @@
 extends Control
 
 @onready var cat = %"Jumpscare cat"
+@onready var scream = %"Scream"
 var time = 0.0
+
+func _ready():
+	scream.play()
 
 func _process(delta):
 	time += delta

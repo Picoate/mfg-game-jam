@@ -116,3 +116,5 @@ func reset_night():
 	cat_blocked = false
 	night_running = true
 	get_tree().change_scene_to_file(main_scene)
+	
+	

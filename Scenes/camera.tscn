@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://b6wpbqlwcvaid" path="res://Scripts/camera_button_2.gd" id="3_pqp4w"]
 [ext_resource type="Script" uid="uid://b8fhvta44l7k2" path="res://Scripts/camera_button_3.gd" id="4_7o1f6"]
 [ext_resource type="Texture2D" uid="uid://toutl7jdu48q" path="res://Sprites/backgrond/camera2.png" id="4_n8ffe"]
+[ext_resource type="AudioStream" uid="uid://2o1vkjaqyjhv" path="res://Sfx/blipSelect.wav" id="5_15436"]
 [ext_resource type="Script" uid="uid://dbmul625xgmj" path="res://Scripts/camera_button_4.gd" id="5_c66t7"]
 [ext_resource type="Texture2D" uid="uid://csk7a8hf7f7m5" path="res://Sprites/backgrond/camera3.png" id="6_akgx8"]
 [ext_resource type="Script" uid="uid://bsrqeihu818w4" path="res://Scripts/camera_button_5.gd" id="6_c66t7"]
@@ -17,6 +18,7 @@
 [ext_resource type="Script" uid="uid://c58hbxihrryve" path="res://Scripts/power.gd" id="14_akgx8"]
 [ext_resource type="Texture2D" uid="uid://bbgaop6oi0et2" path="res://Sprites/Catenpiper.png" id="15_0pbyf"]
 [ext_resource type="Script" uid="uid://c84vqcpskf8c1" path="res://Scripts/warning_timer.gd" id="16_353a5"]
+[ext_resource type="AudioStream" uid="uid://b624ap8b6qw5k" path="res://Sfx/atlasaudio-horror-ambience-512255.mp3" id="19_84isq"]
 
 [sub_resource type="GDScript" id="GDScript_7pnm2"]
 
@@ -56,6 +58,7 @@ theme_override_font_sizes/font_size = 16
 text = "Camera1"
 script = ExtResource("1_f1cf7")
 cam_image = ExtResource("1_mhsga")
+click_sound = ExtResource("5_15436")
 
 [node name="CameraButton2" type="Button" parent="." unique_id=216734765]
 offset_left = 1096.0
@@ -67,6 +70,7 @@ theme_override_font_sizes/font_size = 16
 text = "Camera2"
 script = ExtResource("3_pqp4w")
 cam_image = ExtResource("4_n8ffe")
+click_sound = ExtResource("5_15436")
 
 [node name="CameraButton3" type="Button" parent="." unique_id=2054725969]
 offset_left = 1167.0
@@ -78,6 +82,7 @@ theme_override_font_sizes/font_size = 16
 text = "Camera3"
 script = ExtResource("4_7o1f6")
 cam_image = ExtResource("6_akgx8")
+click_sound = ExtResource("5_15436")
 
 [node name="CameraButton4" type="Button" parent="." unique_id=388358122]
 offset_left = 1073.0
@@ -89,6 +94,7 @@ theme_override_font_sizes/font_size = 16
 text = "Camera4"
 script = ExtResource("5_c66t7")
 cam_image = ExtResource("8_0pbyf")
+click_sound = ExtResource("5_15436")
 
 [node name="CameraButton5" type="Button" parent="." unique_id=1039666131]
 offset_left = 906.0
@@ -100,6 +106,7 @@ theme_override_font_sizes/font_size = 16
 text = "Camera5"
 script = ExtResource("6_c66t7")
 cam_image = ExtResource("10_353a5")
+click_sound = ExtResource("5_15436")
 
 [node name="CameraButton6" type="Button" parent="." unique_id=1538728857]
 offset_left = 919.0
@@ -111,6 +118,7 @@ theme_override_font_sizes/font_size = 16
 text = "Camera6"
 script = ExtResource("7_3he0p")
 cam_image = ExtResource("12_cmnkm")
+click_sound = ExtResource("5_15436")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=888265973]
 offset_left = 1016.0
@@ -137,6 +145,7 @@ theme_override_fonts/font = ExtResource("3_cmnkm")
 theme_override_font_sizes/font_size = 25
 text = "Back"
 script = ExtResource("1_375tr")
+click_sound = ExtResource("5_15436")
 
 [node name="Power" type="Label" parent="." unique_id=4036013]
 offset_left = 311.0
@@ -151,3 +160,7 @@ offset_top = 674.0
 offset_right = 704.0
 offset_bottom = 697.0
 script = ExtResource("16_353a5")
+
+[node name="ambience" type="AudioStreamPlayer2D" parent="." unique_id=816261760]
+stream = ExtResource("19_84isq")
+autoplay = true

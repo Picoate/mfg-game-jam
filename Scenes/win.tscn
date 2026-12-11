@@ -4,6 +4,8 @@
 [ext_resource type="FontFile" uid="uid://c4ayklft8hjqs" path="res://Sprites/Ghastly Panic.ttf" id="1_g1l0l"]
 [ext_resource type="FontFile" uid="uid://ddn68tk3vn2fb" path="res://Sprites/BitcountGridDouble-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf" id="2_3xxyo"]
 [ext_resource type="Script" uid="uid://i6gobxlf27lb" path="res://Scripts/nother_main_menu_button.gd" id="2_611cj"]
+[ext_resource type="AudioStream" uid="uid://dhn8cimr0oyrd" path="res://Sfx/button sound 1.wav" id="4_3xxyo"]
+[ext_resource type="AudioStream" uid="uid://cru62xlnvmr7" path="res://Sfx/mondamusic-horror-ambience-529568.mp3" id="6_ru4ub"]
 
 [node name="win" type="Node2D" unique_id=293667178]
 
@@ -31,6 +33,7 @@ theme_override_fonts/font = ExtResource("2_3xxyo")
 theme_override_font_sizes/font_size = 35
 text = "RETRY"
 script = ExtResource("1_3mm25")
+click_sound = ExtResource("4_3xxyo")
 
 [node name="nother main menu button" type="Button" parent="." unique_id=1977309391]
 offset_left = 765.0
@@ -41,3 +44,8 @@ theme_override_fonts/font = ExtResource("2_3xxyo")
 theme_override_font_sizes/font_size = 35
 text = "Main Menu"
 script = ExtResource("2_611cj")
+click_sound = ExtResource("4_3xxyo")
+
+[node name="ambience" type="AudioStreamPlayer2D" parent="." unique_id=1713875138]
+stream = ExtResource("6_ru4ub")
+autoplay = true

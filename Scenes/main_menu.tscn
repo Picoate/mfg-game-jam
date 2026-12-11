@@ -4,6 +4,9 @@
 [ext_resource type="Script" uid="uid://3lg80dqh7its" path="res://Scripts/go_to_night.gd" id="2_48xlc"]
 [ext_resource type="FontFile" uid="uid://c4ayklft8hjqs" path="res://Sprites/Ghastly Panic.ttf" id="2_ce3w2"]
 [ext_resource type="FontFile" uid="uid://ddn68tk3vn2fb" path="res://Sprites/BitcountGridDouble-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf" id="3_n45e2"]
+[ext_resource type="Script" uid="uid://bvmf2eixxlia5" path="res://Scripts/tutorial.gd" id="5_n45e2"]
+[ext_resource type="AudioStream" uid="uid://dhn8cimr0oyrd" path="res://Sfx/button sound 1.wav" id="6_opfnp"]
+[ext_resource type="AudioStream" uid="uid://cru62xlnvmr7" path="res://Sfx/mondamusic-horror-ambience-529568.mp3" id="7_cp0ys"]
 
 [node name="main menu" type="Node2D" unique_id=1325421372]
 
@@ -39,6 +42,7 @@ theme_override_fonts/font = ExtResource("3_n45e2")
 theme_override_font_sizes/font_size = 75
 text = "Go to Night"
 script = ExtResource("2_48xlc")
+click_sound = ExtResource("6_opfnp")
 
 [node name="Tutorial" type="Button" parent="." unique_id=1533061452]
 offset_left = 2.0
@@ -48,4 +52,9 @@ offset_bottom = 454.0
 theme_override_fonts/font = ExtResource("3_n45e2")
 theme_override_font_sizes/font_size = 75
 text = "Tutorial"
-script = ExtResource("2_48xlc")
+script = ExtResource("5_n45e2")
+click_sound = ExtResource("6_opfnp")
+
+[node name="ambience" type="AudioStreamPlayer2D" parent="." unique_id=994843011]
+stream = ExtResource("7_cp0ys")
+autoplay = true
