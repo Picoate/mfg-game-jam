@@ -70,15 +70,11 @@ func handle_door(delta):
 			if attack_timer <= 0:
 				jumpscare()
 	else:
-		if not door_closed():
-			jumpscare()
-			return
 		leave_timer -= delta
 		if leave_timer <= 0:
 			cat_location = cat_start
 			cat_blocked = false
 			cat_timer = 0.0
-
 func drain_power(delta):
 	if power <= 0:
 		return

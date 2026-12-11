@@ -4,7 +4,7 @@ extends Button
 @onready var cam_cat = %"Cam cat"
 
 @export var cam_image: Texture2D
-@export var cat_position = Vector2(564, 435)
+@export var cat_position = Vector2(499, 192)
 @export var cat_size = Vector2(318, 377)
 
 var cam_name = ""
