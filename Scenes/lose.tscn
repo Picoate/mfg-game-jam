@@ -1,15 +1,23 @@
 [gd_scene format=3 uid="uid://wl7nw3oxulg7"]
 
 [ext_resource type="Script" uid="uid://crj1ud1gf0bni" path="res://Scripts/retry_button.gd" id="1_g0cl2"]
+[ext_resource type="FontFile" uid="uid://ddn68tk3vn2fb" path="res://Sprites/BitcountGridDouble-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf" id="1_qgh6o"]
 [ext_resource type="Script" uid="uid://cnytmjgkr12jq" path="res://Scripts/main_menu_button.gd" id="2_04a82"]
+[ext_resource type="FontFile" uid="uid://c4ayklft8hjqs" path="res://Sprites/Ghastly Panic.ttf" id="4_7jneu"]
 
 [node name="lose" type="Node2D" unique_id=318000652]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=174580675]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
 
 [node name="retry button" type="Button" parent="." unique_id=570379421]
 offset_left = 284.0
 offset_top = 419.0
 offset_right = 527.0
 offset_bottom = 518.0
+theme_override_fonts/font = ExtResource("1_qgh6o")
 theme_override_font_sizes/font_size = 35
 text = "Restart night?"
 script = ExtResource("1_g0cl2")
@@ -19,14 +27,17 @@ offset_left = 714.0
 offset_top = 420.0
 offset_right = 998.0
 offset_bottom = 522.0
+theme_override_fonts/font = ExtResource("1_qgh6o")
 theme_override_font_sizes/font_size = 33
 text = "Go to main menu"
 script = ExtResource("2_04a82")
 
 [node name="Label" type="Label" parent="." unique_id=1227307125]
-offset_left = 213.0
-offset_top = 117.0
-offset_right = 1073.0
-offset_bottom = 322.0
-theme_override_font_sizes/font_size = 150
+offset_left = 321.0
+offset_top = 54.0
+offset_right = 973.0
+offset_bottom = 330.0
+theme_override_colors/font_color = Color(0.94509804, 0.09019608, 0, 1)
+theme_override_fonts/font = ExtResource("4_7jneu")
+theme_override_font_sizes/font_size = 300
 text = "GAME OVER"

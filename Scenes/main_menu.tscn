@@ -2,8 +2,15 @@
 
 [ext_resource type="Texture2D" uid="uid://bbgaop6oi0et2" path="res://Sprites/Catenpiper.png" id="1_48xlc"]
 [ext_resource type="Script" uid="uid://3lg80dqh7its" path="res://Scripts/go_to_night.gd" id="2_48xlc"]
+[ext_resource type="FontFile" uid="uid://c4ayklft8hjqs" path="res://Sprites/Ghastly Panic.ttf" id="2_ce3w2"]
+[ext_resource type="FontFile" uid="uid://ddn68tk3vn2fb" path="res://Sprites/BitcountGridDouble-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf" id="3_n45e2"]
 
 [node name="main menu" type="Node2D" unique_id=1325421372]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1083207135]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
 
 [node name="cattenpiper" type="TextureRect" parent="." unique_id=1141585147]
 offset_left = 121.0
@@ -13,9 +20,13 @@ offset_bottom = 2378.6328
 texture = ExtResource("1_48xlc")
 
 [node name="Label" type="Label" parent="." unique_id=797292969]
-offset_right = 687.0
-offset_bottom = 457.0
-theme_override_font_sizes/font_size = 125
+offset_left = 104.0
+offset_top = -6.0
+offset_right = 612.0
+offset_bottom = 365.0
+theme_override_colors/font_color = Color(0.94509804, 0.09019608, 0, 1)
+theme_override_fonts/font = ExtResource("2_ce3w2")
+theme_override_font_sizes/font_size = 200
 text = "Grayson's 
 Diner"
 
@@ -24,6 +35,7 @@ offset_left = 2.0
 offset_top = 465.0
 offset_right = 99.0
 offset_bottom = 496.0
+theme_override_fonts/font = ExtResource("3_n45e2")
 theme_override_font_sizes/font_size = 75
 text = "Go to Night"
 script = ExtResource("2_48xlc")
@@ -33,6 +45,7 @@ offset_left = 2.0
 offset_top = 343.0
 offset_right = 423.0
 offset_bottom = 454.0
+theme_override_fonts/font = ExtResource("3_n45e2")
 theme_override_font_sizes/font_size = 75
 text = "Tutorial"
 script = ExtResource("2_48xlc")

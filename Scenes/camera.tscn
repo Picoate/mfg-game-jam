@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cisdgrhkpbkgx" path="res://Scripts/back_button.gd" id="1_375tr"]
 [ext_resource type="Script" uid="uid://ck8prynlrsf" path="res://Scripts/camera_button_1.gd" id="1_f1cf7"]
 [ext_resource type="Texture2D" uid="uid://b228d8c8t1kew" path="res://Sprites/backgrond/camera1.png" id="1_mhsga"]
+[ext_resource type="FontFile" uid="uid://ddn68tk3vn2fb" path="res://Sprites/BitcountGridDouble-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf" id="3_cmnkm"]
 [ext_resource type="Script" uid="uid://b6wpbqlwcvaid" path="res://Scripts/camera_button_2.gd" id="3_pqp4w"]
 [ext_resource type="Script" uid="uid://b8fhvta44l7k2" path="res://Scripts/camera_button_3.gd" id="4_7o1f6"]
 [ext_resource type="Texture2D" uid="uid://toutl7jdu48q" path="res://Sprites/backgrond/camera2.png" id="4_n8ffe"]
@@ -50,6 +51,7 @@ offset_left = 1007.0
 offset_top = 519.0
 offset_right = 1085.0
 offset_bottom = 550.0
+theme_override_fonts/font = ExtResource("3_cmnkm")
 theme_override_font_sizes/font_size = 16
 text = "Camera1"
 script = ExtResource("1_f1cf7")
@@ -60,6 +62,7 @@ offset_left = 1096.0
 offset_top = 501.0
 offset_right = 1174.0
 offset_bottom = 532.0
+theme_override_fonts/font = ExtResource("3_cmnkm")
 theme_override_font_sizes/font_size = 16
 text = "Camera2"
 script = ExtResource("3_pqp4w")
@@ -70,6 +73,7 @@ offset_left = 1167.0
 offset_top = 571.0
 offset_right = 1245.0
 offset_bottom = 602.0
+theme_override_fonts/font = ExtResource("3_cmnkm")
 theme_override_font_sizes/font_size = 16
 text = "Camera3"
 script = ExtResource("4_7o1f6")
@@ -80,6 +84,7 @@ offset_left = 1073.0
 offset_top = 629.0
 offset_right = 1151.0
 offset_bottom = 660.0
+theme_override_fonts/font = ExtResource("3_cmnkm")
 theme_override_font_sizes/font_size = 16
 text = "Camera4"
 script = ExtResource("5_c66t7")
@@ -90,6 +95,7 @@ offset_left = 906.0
 offset_top = 542.0
 offset_right = 984.0
 offset_bottom = 573.0
+theme_override_fonts/font = ExtResource("3_cmnkm")
 theme_override_font_sizes/font_size = 16
 text = "Camera5"
 script = ExtResource("6_c66t7")
@@ -100,6 +106,7 @@ offset_left = 919.0
 offset_top = 621.0
 offset_right = 997.0
 offset_bottom = 652.0
+theme_override_fonts/font = ExtResource("3_cmnkm")
 theme_override_font_sizes/font_size = 16
 text = "Camera6"
 script = ExtResource("7_3he0p")
@@ -115,8 +122,9 @@ color = Color(0, 0, 0, 1)
 [node name="Label" type="Label" parent="ColorRect" unique_id=1621738808]
 layout_mode = 0
 offset_left = 2.0
-offset_right = 42.0
-offset_bottom = 23.0
+offset_right = 33.0
+offset_bottom = 22.0
+theme_override_fonts/font = ExtResource("3_cmnkm")
 text = "you"
 uppercase = true
 
@@ -125,6 +133,8 @@ offset_left = 815.0
 offset_top = 667.0
 offset_right = 934.0
 offset_bottom = 707.0
+theme_override_fonts/font = ExtResource("3_cmnkm")
+theme_override_font_sizes/font_size = 25
 text = "Back"
 script = ExtResource("1_375tr")
 
