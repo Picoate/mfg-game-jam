@@ -1,13 +1,22 @@
 extends Button
 
 @onready var camera_image = %"Camera image"
+@onready var cam_cat = %"Cam cat"
 
-@export var cam_name = "CameraButton2"
 @export var cam_image: Texture2D
+@export var cat_position = Vector2(44, 380)
+@export var cat_size = Vector2(318, 377)
+
+var cam_name = ""
 
 func _ready():
+	cam_name = name.replace("Button", "")
 	toggle_mode = true
 	pressed.connect(_on_pressed)
+	if Global.current_cam == cam_name:
+		show_cam()
+
+func _process(_delta):
 	if Global.current_cam == cam_name:
 		show_cam()
 
@@ -17,4 +26,7 @@ func _on_pressed():
 
 func show_cam():
 	camera_image.texture = cam_image
+	cam_cat.visible = Global.cat_location == cam_name
+	cam_cat.position = cat_position
+	cam_cat.size = cat_size
 	button_pressed = true

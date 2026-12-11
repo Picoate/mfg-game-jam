@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://delrhwodlhvxu"]
+
+[ext_resource type="Texture2D" uid="uid://d3w7m1ccj1ygj" path="res://Sprites/backgrond/jumpscare.png" id="1_lc0cw"]
+
+[node name="jumpscare" type="Node2D" unique_id=2034229197]
+
+[node name="Jumpscare" type="Sprite2D" parent="." unique_id=2112147640]
+position = Vector2(688, 561)
+scale = Vector2(3.2986379, 3.2986383)
+texture = ExtResource("1_lc0cw")

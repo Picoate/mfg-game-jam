@@ -11,7 +11,12 @@ func _ready():
 	update_door()
 
 func _on_pressed():
+	if Global.power <= 0:
+		return
 	Global.right_door_on = !Global.right_door_on
+	update_door()
+
+func _process(_delta):
 	update_door()
 
 func update_door():
